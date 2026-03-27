@@ -33,7 +33,7 @@ Supported blend modes are: `alpha`, `screen`, `dodge`, `add`, `multiply`, `burn`
 
 `blend=alpha`
 
-# 3. Fade
+## 3. Fade
 Defines when the sky should be rendered throughout the day. These objects are optional.
 This object uses the hh:mm format to define the in-game time.
 
