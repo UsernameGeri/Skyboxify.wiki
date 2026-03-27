@@ -75,3 +75,78 @@ Instructions for the tool are documented within the blend file. Only the most ba
 [skybox rotation.blend](https://1078790420-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fkrje7NVonSJALxtU3KtJ%2Fuploads%2Fh7KKRyuHKoBirJfhwwjc%2Fskybox%20rotation.blend?alt=media&token=3575fe2f-e528-4916-8ba9-20f68220395b)
 
 Blender is a free, open source software. Download at https://www.blender.org/
+
+## 6. Speed
+Defines how many rotations should the sky make per an in-game day. This object is optional.
+Default value is `1`.
+
+`speed=0.1234`
+
+## 7. Days Loop
+Defines a range of days to loop. This object is optional.
+This range goes from 0 to daysLoop-1, so a loop of 10 days will range from 0 to 9.
+Default value is `8`.
+
+`daysLoop=15`
+
+## 8. Days
+Defines which days the sky should be rendered on inside the `daysLoop`. This object is optional.
+Within this object, multiple days, as well as whole ranges can be specified.
+These values can be separated by a space or a comma `,`.
+
+`days=0 1 2 6-10 14`\
+`days=0,1,2,6-10,14`
+
+## 9. Weather
+Defines during which type of weather should the sky be rendered. This object is optional.
+Default value is `clear`.
+Valid entries are: `clear`, `rain`, `thunder`.
+These entries must be separated by a `space`.
+
+`weather=clear rain`
+
+## 10. Biomes
+Defines in which biomes should the sky be rendered in. This object is optional.
+When not specified, the sky will be rendered in all biomes.
+These entries must be separated by a space.
+
+`biomes=plains forest river`
+
+In addition, an exclamation mark `!` can be used to invert the biome selection, meaning that the sky will *not* be rendered in the specified list, but will be everywhere else.
+
+`biomes=!plains forest river`
+
+## 11. Heights
+Defines at which Y level(s) should the sky be rendered in. This object is optional.
+When not specified, the sky will be rendered at all Y levels.
+Within this object, multiple Y levels, as well as whole ranges can be specified.
+These values can be separated by a space or a comma `,`.
+
+`heights=70 72 100-115`\
+`heights=70,72,100-115`
+
+Ranges can be specified as lowest-to-highest, or highest-to-lowest, such as:\
+`heights=100-115`\
+or\
+`heights=115-100`
+
+_The following configurations currently do not work, there are currently discrepancies with Optifine's format._
+***
+When using negative hight values in a range, the second value must be in brackets: `heights=-20-(-10)`
+
+This will also work: `heights=(-20)-(-10)`
+
+However this will not work: `heights=-20--10`
+
+Positive values can also be placed in brackets: `heights=(100)-(115)`
+***
+
+## 12. Transition
+Defines how many seconds should it take for the sky to fade in when certain conditions are met. This object is optional.
+Default value is `1`.
+This object only effects `biomes` and `heights`.
+
+`transition=10`
+
+## Template pack
+_todo_
