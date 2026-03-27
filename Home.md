@@ -148,5 +148,5 @@ This object only effects `biomes` and `heights`.
 
 `transition=10`
 
-## Template pack
+## Examples and template pack
 _todo_
