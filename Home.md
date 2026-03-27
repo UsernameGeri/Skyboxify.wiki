@@ -13,9 +13,9 @@ To begin writing your properties file, create a text file, and save it with a .p
 ## 0. Dimensions
 Before starting, it is important to know that dimensions are controlled by which folder the properties files are placed inside.
 Vanilla dimensions:
-* The Overworld: 'world0'
-* The Nether: 'world-1'
-* The End: 'world1'
+* The Overworld: `world0`
+* The Nether: `world-1`
+* The End: `world1`
 
 ## 1. Source
 Defines the source texture used for rendering the sky. This object is required.
