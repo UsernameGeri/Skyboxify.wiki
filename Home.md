@@ -101,7 +101,7 @@ These values can be separated by a space or a comma `,`.
 Defines during which type of weather should the sky be rendered. This object is optional.
 Default value is `clear`.
 Valid entries are: `clear`, `rain`, `thunder`.
-These entries must be separated by a `space`.
+These entries must be separated by a space.
 
 `weather=clear rain`
 
